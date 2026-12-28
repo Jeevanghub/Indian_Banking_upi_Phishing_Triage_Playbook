@@ -65,3 +65,10 @@ Designed to align with **SOC Operations**, **Fraud Prevention**, **Incident Resp
 
 ---
 Built by **Jeevan K** 
+
+---
+## 📸 Triage Tool Verification Screenshots
+- **VirusTotal URL Check:** ![VirusTotal](ScreenshotP1S1.png)
+- **urlscan.io Domain Analysis:** ![urlscan.io](ScreenshotP1S2.png)
+- **MXToolbox Header Analysis:** ![MXToolbox](ScreenshotP1S3.png)
+-
